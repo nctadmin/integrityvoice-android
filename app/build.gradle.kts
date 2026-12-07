@@ -106,8 +106,8 @@ android {
         applicationId = packageName
         minSdk = 28
         targetSdk = 37
-        versionCode = 602010 // 6.02.010
-        versionName = "6.3.0-alpha"
+        versionCode = 10000 // IntegrityVoice 1.0.0
+        versionName = "1.0.0"
 
         manifestPlaceholders["appAuthRedirectScheme"] = packageName
 
